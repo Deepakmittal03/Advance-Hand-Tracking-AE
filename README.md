@@ -4,7 +4,7 @@
 ![Tech](https://img.shields.io/badge/Built%20With-JavaScript%20%7C%20MediaPipe-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
----
+--- 
   
 ## 🚀 Overview.  
 
